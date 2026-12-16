@@ -1,0 +1,429 @@
+{
+ "as_of": "2026-12-16",
+ "fetch_time": "17:55",
+ "fetch_time_et": "11:55 ET",
+ "quote_session": "RTH",
+ "doctrine": "v10.2 (zones v9.9.1 + sleeve v9.11 + 11, 15 and 23 Nov 2026 amendments)",
+ "engine_build": "2026-11-23 v10.2 (stress cap + CC timing + VRP info + manual gamma; test_v10_2_decisions.py)",
+ "data_quality": {
+  "earnings_date_stale_or_unknown": [],
+  "gate0_rsi_basis": "weekly",
+  "holiday_calendar_ok": true
+ },
+ "exp_date": "2027-01-15",
+ "dte": 30,
+ "nlv_assumed": 40000.0,
+ "expiry_note": "monthly_in_window",
+ "gate0": {
+  "posture": "NO_TRADE",
+  "score": 1.5,
+  "vix": 25.09,
+  "vix3m": 25.63,
+  "spy": 691.91,
+  "failing": [
+   "G0-1 VIX",
+   "G0-3 % > 50D MA",
+   "G0-4 % > 20D MA",
+   "G0-5 SPY vs 20D",
+   "G0-6 SPY vs 50D",
+   "G0-7 SPY vs 200D",
+   "G0-8 SPY RSI wkly",
+   "G0-9 1M new highs"
+  ],
+  "spy_rv20": 27.44,
+  "vrp": -2.35,
+  "vrp_cap_active": false,
+  "gamma_manual": null,
+  "stress_cap_applies": true
+ },
+ "cc_timing_wait": {
+  "BMY": "oversold_today",
+  "CVX": "oversold_today",
+  "D": "oversold_today",
+  "DUK": "oversold_today",
+  "EXC": "oversold_today",
+  "IBIT": "oversold_today",
+  "JNJ": "oversold_today",
+  "KHC": "oversold_today",
+  "KMB": "no_close_above_ma20_since_oversold_1_sessions_ago",
+  "KO": "oversold_today",
+  "LOW": "oversold_today",
+  "MMM": "oversold_today",
+  "MO": "no_close_above_ma20_since_oversold_1_sessions_ago",
+  "NEE": "oversold_today",
+  "OXY": "oversold_today",
+  "PFE": "oversold_today",
+  "SCHD": "oversold_today",
+  "SO": "oversold_today",
+  "SWK": "oversold_today",
+  "TGT": "no_close_above_ma20_since_oversold_1_sessions_ago",
+  "USB": "oversold_today",
+  "XOM": "oversold_today"
+ },
+ "zone_counts": {
+  "A": 21,
+  "B": 11,
+  "C": 1,
+  "GOLD": 1,
+  "IBIT": 1,
+  "LEV": 2
+ },
+ "high_vol_sleeve": {
+  "IBIT": {
+   "px": 24.215,
+   "verdict": "REJECT",
+   "blocked_by": [
+    "FILTER_SCORE(1/4<3)"
+   ],
+   "flags": [
+    "STRESS_CAP(NO_TRADE:max_1_contract,post_trade_put_notional<=90%_total_cash)"
+   ],
+   "pct_b": 0.086,
+   "band_zone": null,
+   "strike": 22.0,
+   "otm_pct": 9.1,
+   "structure": "csp",
+   "long_strike": null,
+   "width": null,
+   "max_loss_put_phase": null,
+   "delta": -0.2887,
+   "credit": 125.0,
+   "ann_yield": 69.13,
+   "pct_nlv": 5.5,
+   "iv_feed": 0.7803,
+   "hv30": 0.6836,
+   "iv_over_hv30": 1.141,
+   "trend_gate": null,
+   "own_trend": {
+    "sma50": 38.77,
+    "sma100": 40.61,
+    "bull": false
+   },
+   "off_1y_high_pct": -56.3,
+   "ret_1m_pct": -34.2,
+   "confirm_on_ibkr": [
+    "IBIT_vol_gate_IVpct13w>50_AND_IV>=HV30_on_IBKR_(fail=1_contract_accumulation_bid)",
+    "stress_cap_v10_2:post_trade_total_put_notional<=90pct_of_total_cash_(USD+EUR+bills+XEON)_on_IBKR",
+    "depth_bidsize_x_asksize_not_in_feed"
+   ]
+  },
+  "SOXL": {
+   "px": 34.07,
+   "verdict": "REJECT",
+   "blocked_by": [
+    "TREND_GATE(NVDA close 119.28 / SMA50 177.6 / SMA100 198.44)",
+    "VOL_AT_FILL(IV/HV30=0.627<0.95)"
+   ],
+   "flags": [
+    "EXDIV_INSIDE_TENOR_IGNORED_LOW_YIELD",
+    "INFO_LOW_VOLUME(17)",
+    "INFO_WIDE_SPREAD(33.7%)"
+   ],
+   "pct_b": 0.3709,
+   "band_zone": "B",
+   "strike": 22.0,
+   "otm_pct": 35.4,
+   "structure": "put_spread",
+   "long_strike": 16.0,
+   "width": 6.0,
+   "max_loss_put_phase": 530.0,
+   "delta": -0.1315,
+   "credit": 70.0,
+   "ann_yield": 38.71,
+   "pct_nlv": 5.5,
+   "iv_feed": 1.7793,
+   "hv30": 2.8365,
+   "iv_over_hv30": 0.627,
+   "trend_gate": {
+    "ref": "NVDA",
+    "close": 119.28,
+    "sma50": 177.6,
+    "sma100": 198.44,
+    "bull": false
+   },
+   "own_trend": {
+    "sma50": 67.83,
+    "sma100": 98.01,
+    "bull": false
+   },
+   "off_1y_high_pct": -88.7,
+   "ret_1m_pct": -30.1,
+   "confirm_on_ibkr": [
+    "delta_at_skewed_put_IV_confirm_on_IBKR",
+    "IV_and_HV30_must_be_reconfirmed_on_IBKR",
+    "quote_warnings_present:WIDE_SPREAD,LOW_VOLUME",
+    "depth_bidsize_x_asksize_not_in_feed"
+   ]
+  },
+  "TQQQ": {
+   "px": 44.2818,
+   "verdict": "REJECT",
+   "blocked_by": [
+    "TREND_GATE(QQQ close 632.68 / SMA50 681.21 / SMA100 700.23)",
+    "VOL_AT_FILL(IV/HV30=0.738<0.95)"
+   ],
+   "flags": [
+    "EXDIV_INSIDE_TENOR_IGNORED_LOW_YIELD",
+    "INFO_LOW_VOLUME(43)",
+    "INFO_WIDE_SPREAD(12.0%)"
+   ],
+   "pct_b": 0.2421,
+   "band_zone": "B",
+   "strike": 32.5,
+   "otm_pct": 26.6,
+   "structure": "csp",
+   "long_strike": null,
+   "width": null,
+   "max_loss_put_phase": null,
+   "delta": -0.0922,
+   "credit": 94.0,
+   "ann_yield": 35.19,
+   "pct_nlv": 8.1,
+   "iv_feed": 0.9092,
+   "hv30": 1.2314,
+   "iv_over_hv30": 0.738,
+   "trend_gate": {
+    "ref": "QQQ",
+    "close": 632.68,
+    "sma50": 681.21,
+    "sma100": 700.23,
+    "bull": false
+   },
+   "own_trend": {
+    "sma50": 58.96,
+    "sma100": 65.89,
+    "bull": false
+   },
+   "off_1y_high_pct": -49.0,
+   "ret_1m_pct": -16.5,
+   "confirm_on_ibkr": [
+    "delta_at_skewed_put_IV_confirm_on_IBKR",
+    "IV_and_HV30_must_be_reconfirmed_on_IBKR",
+    "quote_warnings_present:WIDE_SPREAD,LOW_VOLUME",
+    "depth_bidsize_x_asksize_not_in_feed"
+   ]
+  },
+  "nvda_earnings": {
+   "date": "2027-02-24",
+   "blackout": false,
+   "date_status": "ok"
+  },
+  "backtest_ref": {
+   "SOXL_15d5d_spread_NVDA_gate": "assigned 8%/cycle; +14%/yr full (+20% OOS 2020-26); worst position CVaR5 -34%; if assignments never recover +5%/yr (naked 10d: -1%)",
+   "TQQQ_10d_QQQ_gate_35DTE": "assigned 3%/cycle; worst position CVaR5 -22% (v9.10 %B map: -28%)",
+   "joint_stress_60k": "worst joint mark-to-market -$8.7k (-14.5% NLV); -$5.0k if nothing recovers"
+  }
+ },
+ "actionable": [
+  {
+   "sym": "IAU",
+   "zone": "GOLD",
+   "verdict": "PROVISIONAL_PASS",
+   "strike": 67.0,
+   "exp": "2027-01-15",
+   "dte": 30,
+   "delta": -0.3994,
+   "bid": 1.25,
+   "credit": 125.0,
+   "ann_yield": 22.7,
+   "pct_nlv": 16.8,
+   "score_4": 3,
+   "iv": 0.3396,
+   "iv_over_hv30": 1.043,
+   "vol_rank_proxy": 76.6,
+   "beta_rate": 1.009,
+   "anchor": 67.01,
+   "anchor_rule": "40-delta (gold)",
+   "flags": [
+    "STRESS_CAP(NO_TRADE:max_1_contract,post_trade_put_notional<=90%_total_cash)",
+    "INFO_LOW_OI(221)",
+    "INFO_LOW_VOLUME(3)",
+    "INFO_WIDE_SPREAD(24.56%)"
+   ],
+   "confirm_on_ibkr": [
+    "quote_warnings_present:WIDE_SPREAD,LOW_OI,LOW_VOLUME",
+    "stress_cap_v10_2:post_trade_total_put_notional<=90pct_of_total_cash_(USD+EUR+bills+XEON)_on_IBKR",
+    "gold_cap_40pct_of_NLV_counts_IAU_shares_plus_all_gold_puts_check_on_IBKR",
+    "depth_bidsize_x_asksize_not_in_feed"
+   ],
+   "alt_expiries": [
+    {
+     "exp": "2027-01-22",
+     "dte": 37,
+     "note": "in_window"
+    },
+    {
+     "exp": "2027-01-29",
+     "dte": 44,
+     "note": "in_window"
+    }
+   ]
+  }
+ ],
+ "near_miss": [
+  {
+   "sym": "IBIT",
+   "zone": "IBIT",
+   "strike": 22.0,
+   "blocked_by": "FILTER_SCORE(1/4<3)",
+   "ann_yield": 69.13
+  },
+  {
+   "sym": "MO",
+   "zone": "B",
+   "strike": 70.0,
+   "blocked_by": "POSTURE(1.5<5.0)",
+   "ann_yield": 10.95
+  },
+  {
+   "sym": "OKE",
+   "zone": "B",
+   "strike": 77.5,
+   "blocked_by": "POSTURE(1.5<5.0)",
+   "ann_yield": 4.71
+  }
+ ],
+ "rejected": {
+  "BMY": "FILTER_SCORE(2/4<3) | VOL_AT_FILL(IV/HV30=0.829<0.95)",
+  "D": "RATE_GATE(beta_rate=1.034>0.50) | POSTURE(1.5<5.0)",
+  "EXC": "VOL_RANK_PROXY(9.9<=30) | RATE_GATE(beta_rate=1.119>0.50)",
+  "KHC": "RATE_GATE(beta_rate=1.535>0.50) | POSTURE(1.5<5.0)",
+  "KMB": "FROZEN_NO_NEW_CSP",
+  "MAIN": "POSTURE(1.5<5.0) | NO_LIVE_BID",
+  "NEE": "FILTER_SCORE(2/4<3) | RATE_GATE(beta_rate=1.121>0.50)",
+  "O": "PERMANENTLY_EXCLUDED",
+  "OHI": "PERMANENTLY_EXCLUDED",
+  "OXY": "PERMANENTLY_EXCLUDED",
+  "PFE": "FILTER_SCORE(2/4<3) | VOL_AT_FILL(IV/HV30=0.93<0.95)",
+  "SCHD": "POSTURE(1.5<5.0) | CREDIT_BELOW_MIN($15<$25)",
+  "SOXL": "TREND_GATE(NVDA close 119.28 / SMA50 177.6 / SMA100 198.44) | VOL_AT_FILL(IV/HV30=0.627<0.95)",
+  "T": "PERMANENTLY_EXCLUDED",
+  "TQQQ": "TREND_GATE(QQQ close 632.68 / SMA50 681.21 / SMA100 700.23) | VOL_AT_FILL(IV/HV30=0.738<0.95)",
+  "USB": "FILTER_SCORE(1/4<3) | POSTURE(1.5<5.0)",
+  "VZ": "POSTURE(1.5<5.0) | CREDIT_BELOW_MIN($19<$25)",
+  "WMB": "FILTER_SCORE(2/4<3) | POSTURE(1.5<5.0)",
+  "XOM": "PERMANENTLY_EXCLUDED"
+ },
+ "above_size_cap": {
+  "AWK": {
+   "pct_nlv": 36.2,
+   "strike": 145.0,
+   "also": [
+    "POSTURE(1.5<5.0)"
+   ]
+  },
+  "CSCO": {
+   "pct_nlv": 25.0,
+   "strike": 100.0,
+   "also": [
+    "POSTURE(1.5<4.0)"
+   ]
+  },
+  "CVX": {
+   "pct_nlv": 45.0,
+   "strike": 180.0,
+   "also": [
+    "FILTER_SCORE(2/4<3)",
+    "POSTURE(1.5<5.0)"
+   ]
+  },
+  "DUK": {
+   "pct_nlv": 30.0,
+   "strike": 120.0,
+   "also": [
+    "VOL_RANK_PROXY(19.8<=30)",
+    "RATE_GATE(beta_rate=0.934>0.50)"
+   ]
+  },
+  "IBM": {
+   "pct_nlv": 61.3,
+   "strike": 245.0,
+   "also": [
+    "POSTURE(1.5<5.0)"
+   ]
+  },
+  "JNJ": {
+   "pct_nlv": 60.0,
+   "strike": 240.0,
+   "also": [
+    "RATE_GATE(beta_rate=0.619>0.50)",
+    "POSTURE(1.5<5.0)"
+   ]
+  },
+  "KO": {
+   "pct_nlv": 22.5,
+   "strike": 90.0,
+   "also": [
+    "VOL_RANK_PROXY(18.5<=30)",
+    "RATE_GATE(beta_rate=0.527>0.50)"
+   ]
+  },
+  "LOW": {
+   "pct_nlv": 50.0,
+   "strike": 200.0,
+   "also": [
+    "VOL_AT_FILL(IV/HV30=0.912<0.95)",
+    "RATE_GATE(beta_rate=2.353>0.50)"
+   ]
+  },
+  "MCD": {
+   "pct_nlv": 66.2,
+   "strike": 265.0,
+   "also": [
+    "POSTURE(1.5<5.0)"
+   ]
+  },
+  "MMM": {
+   "pct_nlv": 42.5,
+   "strike": 170.0,
+   "also": [
+    "VOL_AT_FILL(IV/HV30=0.748<0.95)",
+    "RATE_GATE(beta_rate=1.205>0.50)"
+   ]
+  },
+  "PM": {
+   "pct_nlv": 42.5,
+   "strike": 170.0,
+   "also": [
+    "POSTURE(1.5<5.0)"
+   ]
+  },
+  "SO": {
+   "pct_nlv": 21.9,
+   "strike": 87.5,
+   "also": [
+    "VOL_RANK_PROXY(21.2<=30)",
+    "RATE_GATE(beta_rate=1.046>0.50)"
+   ]
+  },
+  "SWK": {
+   "pct_nlv": 22.5,
+   "strike": 90.0,
+   "also": [
+    "VOL_AT_FILL(IV/HV30=0.885<0.95)",
+    "ZONE_A_NAME_EXCLUSION"
+   ]
+  },
+  "TGT": {
+   "pct_nlv": 38.8,
+   "strike": 155.0,
+   "also": [
+    "VOL_AT_FILL(IV/HV30=0.851<0.95)",
+    "RATE_GATE(beta_rate=0.867>0.50)"
+   ]
+  }
+ },
+ "reader_notes": [
+  "bid/ann_yield are yfinance screening quotes, ~15 min delayed. Confirm on IBKR before any ticket.",
+  "vol_rank_proxy is an HV30 percentile, NOT the 52-week IV Rank the doctrine specifies. No IV history is available from either feed.",
+  "PROVISIONAL_PASS = every doctrine test in this file passed; the items in confirm_on_ibkr still have to be checked live.",
+  "Full inputs remain in brief_market.json / scan.json if a number here needs auditing.",
+  "v10.0: exp_date/dte at the top are the run DEFAULT. A ticker whose earnings fall inside it is moved to an earlier listed Friday (flag EXPIRY_MOVED_BEFORE_EARNINGS) - read exp/dte per row.",
+  "v10.0: EXDIV_INSIDE_TENOR, EARNINGS_INSIDE_TENOR and INFO_LOW_OI / INFO_LOW_VOLUME / INFO_WIDE_SPREAD are flags, not rejects. Liquidity is checked by the owner on IBKR before the ticket.",
+  "15 Nov 2026: EARNINGS_DATE_UNKNOWN / EARNINGS_ESTIMATED_* mean the feed has no usable next earnings date (see data_quality) - get the real date before a ticket. INFO_EARNINGS_DATE_STALE = stale, but the estimate is clear of the tenor. QUOTE_SUSPECT = the feed bid is far above the model price; the yield is not real until IBKR confirms it.",
+  "v10.1 (15 Nov 2026): above_size_cap = strike x 100 is over the per-ticker cap at nlv_assumed (20%; gold 40%; IBIT none). Recompute at the real NLV. INFO_VOL_RANK_PROXY in Zones B/C is information, not a reject (it still rejects in Zone A). ATR is the true-range ATR(14). alt_expiries lists other listed expiries (30-55 DTE) for when the default expiry week is taken.",
+  "15 Nov 2026: G0-8 is now the WEEKLY RSI the spec asks for (it was daily until 13 Nov) - gate0.spy_rsi_basis says which was used. Scores before this date are not like-for-like on that indicator.",
+  "v10.2 (23 Nov 2026): gate0.vrp = VIX - SPY RV20, INFORMATION ONLY (the cap was rejected by backtest). gate0.gamma_manual is the owner's Barchart reading, information only. stress_cap_applies = gold/IBIT new puts are 1 contract max and total put notional after the trade must stay <= 90% of total cash (check on IBKR; flag STRESS_CAP). cc_timing_wait lists underlyings where a covered call must wait (oversold; no close above the 20-day MA yet; max 20 sessions).",
+  "quote_session != RTH: option quotes were taken after the close and are degraded. CREDIT_BELOW_MIN / WIDE_SPREAD / NO_LIVE_BID / yields are not reliable; zone, gate, blackout, ex-div and concentration verdicts are."
+ ]
+}
