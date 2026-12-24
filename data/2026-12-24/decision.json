@@ -1,0 +1,971 @@
+{
+ "as_of": "2026-12-24",
+ "fetch_time": "18:27",
+ "fetch_time_et": "12:27 ET",
+ "quote_session": "RTH",
+ "doctrine": "v10.2 (zones v9.9.1 + sleeve v9.11 + 11, 15 and 23 Nov 2026 amendments)",
+ "engine_build": "2026-11-23 v10.2 (stress cap + CC timing + VRP info + manual gamma; test_v10_2_decisions.py)",
+ "data_quality": {
+  "earnings_date_stale_or_unknown": [],
+  "gate0_rsi_basis": "weekly",
+  "holiday_calendar_ok": true
+ },
+ "exp_date": "2027-01-29",
+ "dte": 36,
+ "nlv_assumed": 40000.0,
+ "expiry_note": "weekly_series_no_monthly_in_window",
+ "gate0": {
+  "posture": "SELECTIVE",
+  "score": 6.5,
+  "vix": 14.95,
+  "vix3m": 18.74,
+  "spy": 740.1,
+  "failing": [
+   "G0-3 % > 50D MA",
+   "G0-6 SPY vs 50D",
+   "G0-7 SPY vs 200D",
+   "G0-9 1M new highs"
+  ],
+  "spy_rv20": 21.19,
+  "vrp": -6.24,
+  "vrp_cap_active": false,
+  "gamma_manual": null,
+  "stress_cap_applies": false
+ },
+ "cc_timing_wait": {
+  "BMY": "no_close_above_ma20_since_oversold_5_sessions_ago",
+  "EXC": "no_close_above_ma20_since_oversold_6_sessions_ago",
+  "JNJ": "no_close_above_ma20_since_oversold_5_sessions_ago",
+  "KHC": "no_close_above_ma20_since_oversold_4_sessions_ago",
+  "KMB": "no_close_above_ma20_since_oversold_2_sessions_ago",
+  "KO": "no_close_above_ma20_since_oversold_5_sessions_ago",
+  "LOW": "no_close_above_ma20_since_oversold_3_sessions_ago",
+  "PFE": "no_close_above_ma20_since_oversold_4_sessions_ago",
+  "SWK": "no_close_above_ma20_since_oversold_6_sessions_ago",
+  "TGT": "no_close_above_ma20_since_oversold_3_sessions_ago",
+  "USB": "no_close_above_ma20_since_oversold_6_sessions_ago"
+ },
+ "zone_counts": {
+  "A": 1,
+  "B": 25,
+  "C": 10,
+  "GOLD": 1,
+  "IBIT": 1,
+  "LEV": 2
+ },
+ "support_table": {
+  "KMB": {
+   "px": 102.61,
+   "support_1y": 103.06,
+   "touches": 6,
+   "dist_pct": -0.44,
+   "low_52w": 89.03,
+   "dist_52w_low_pct": 13.23,
+   "nearest": 103.06,
+   "nearest_dist_pct": -0.44,
+   "low_13w": 92.85,
+   "at_support": true
+  },
+  "PM": {
+   "px": 184.01,
+   "support_1y": 183.52,
+   "touches": 5,
+   "dist_pct": 0.26,
+   "low_52w": 149.1,
+   "dist_52w_low_pct": 18.97,
+   "nearest": 183.52,
+   "nearest_dist_pct": 0.26,
+   "low_13w": 176.16,
+   "at_support": true
+  },
+  "TGT": {
+   "px": 158.93,
+   "support_1y": 157.4,
+   "touches": 3,
+   "dist_pct": 0.96,
+   "low_52w": 91.01,
+   "dist_52w_low_pct": 42.73,
+   "nearest": 157.4,
+   "nearest_dist_pct": 0.96,
+   "low_13w": 144.3,
+   "at_support": true
+  },
+  "OXY": {
+   "px": 52.6,
+   "support_1y": 51.76,
+   "touches": 4,
+   "dist_pct": 1.59,
+   "low_52w": 38.7,
+   "dist_52w_low_pct": 26.41,
+   "nearest": 51.76,
+   "nearest_dist_pct": 1.59,
+   "low_13w": 47.66,
+   "at_support": true
+  },
+  "SCHD": {
+   "px": 34.83,
+   "support_1y": 34.09,
+   "touches": 3,
+   "dist_pct": 2.11,
+   "low_52w": 26.42,
+   "dist_52w_low_pct": 24.15,
+   "nearest": 34.09,
+   "nearest_dist_pct": 2.11,
+   "low_13w": 32.11,
+   "at_support": true
+  },
+  "KO": {
+   "px": 94.03,
+   "support_1y": 91.97,
+   "touches": 4,
+   "dist_pct": 2.19,
+   "low_52w": 65.62,
+   "dist_52w_low_pct": 30.21,
+   "nearest": 91.97,
+   "nearest_dist_pct": 2.19,
+   "low_13w": 84.66,
+   "at_support": true
+  },
+  "NEE": {
+   "px": 83.97,
+   "support_1y": 82.12,
+   "touches": 4,
+   "dist_pct": 2.2,
+   "low_52w": 73.87,
+   "dist_52w_low_pct": 12.03,
+   "nearest": 82.12,
+   "nearest_dist_pct": 2.2,
+   "low_13w": 73.87,
+   "at_support": true
+  },
+  "WFC": {
+   "px": 79.77,
+   "support_1y": 77.8,
+   "touches": 4,
+   "dist_pct": 2.47,
+   "low_52w": 71.94,
+   "dist_52w_low_pct": 9.82,
+   "nearest": 77.8,
+   "nearest_dist_pct": 2.47,
+   "low_13w": 72.52,
+   "at_support": true
+  },
+  "USB": {
+   "px": 53.59,
+   "support_1y": 51.71,
+   "touches": 4,
+   "dist_pct": 3.5,
+   "low_52w": 48.92,
+   "dist_52w_low_pct": 8.71,
+   "nearest": 51.71,
+   "nearest_dist_pct": 3.5,
+   "low_13w": 50.09,
+   "at_support": false
+  },
+  "O": {
+   "px": 59.78,
+   "support_1y": 57.58,
+   "touches": 6,
+   "dist_pct": 3.68,
+   "low_52w": 52.66,
+   "dist_52w_low_pct": 11.91,
+   "nearest": 59.91,
+   "nearest_dist_pct": -0.22,
+   "low_13w": 52.66,
+   "at_support": false
+  },
+  "SO": {
+   "px": 94.24,
+   "support_1y": 90.43,
+   "touches": 9,
+   "dist_pct": 4.04,
+   "low_52w": 81.03,
+   "dist_52w_low_pct": 14.02,
+   "nearest": 93.22,
+   "nearest_dist_pct": 1.09,
+   "low_13w": 81.03,
+   "at_support": false
+  },
+  "JNJ": {
+   "px": 257.4,
+   "support_1y": 246.23,
+   "touches": 4,
+   "dist_pct": 4.34,
+   "low_52w": 196.75,
+   "dist_52w_low_pct": 23.56,
+   "nearest": 246.23,
+   "nearest_dist_pct": 4.34,
+   "low_13w": 243.95,
+   "at_support": false
+  },
+  "LOW": {
+   "px": 219.41,
+   "support_1y": 209.61,
+   "touches": 4,
+   "dist_pct": 4.47,
+   "low_52w": 177.33,
+   "dist_52w_low_pct": 19.18,
+   "nearest": 209.61,
+   "nearest_dist_pct": 4.47,
+   "low_13w": 177.33,
+   "at_support": false
+  },
+  "EXC": {
+   "px": 43.97,
+   "support_1y": 41.82,
+   "touches": 7,
+   "dist_pct": 4.88,
+   "low_52w": 39.37,
+   "dist_52w_low_pct": 10.45,
+   "nearest": 41.82,
+   "nearest_dist_pct": 4.88,
+   "low_13w": 39.45,
+   "at_support": false
+  },
+  "IAU": {
+   "px": 68.24,
+   "support_1y": 64.39,
+   "touches": 1,
+   "dist_pct": 5.63,
+   "low_52w": 64.39,
+   "dist_52w_low_pct": 5.63,
+   "nearest": 64.39,
+   "nearest_dist_pct": 5.63,
+   "low_13w": 64.39,
+   "at_support": false
+  },
+  "PEP": {
+   "px": 141.24,
+   "support_1y": 131.72,
+   "touches": 6,
+   "dist_pct": 6.74,
+   "low_52w": 122.16,
+   "dist_52w_low_pct": 13.51,
+   "nearest": 136.52,
+   "nearest_dist_pct": 3.35,
+   "low_13w": 122.16,
+   "at_support": false
+  },
+  "BMY": {
+   "px": 56.33,
+   "support_1y": 52.46,
+   "touches": 5,
+   "dist_pct": 6.86,
+   "low_52w": 50.43,
+   "dist_52w_low_pct": 10.47,
+   "nearest": 56.43,
+   "nearest_dist_pct": -0.18,
+   "low_13w": 52.58,
+   "at_support": false
+  },
+  "DUK": {
+   "px": 128.87,
+   "support_1y": 119.67,
+   "touches": 7,
+   "dist_pct": 7.14,
+   "low_52w": 111.22,
+   "dist_52w_low_pct": 13.7,
+   "nearest": 127.31,
+   "nearest_dist_pct": 1.21,
+   "low_13w": 111.45,
+   "at_support": false
+  },
+  "VZ": {
+   "px": 51.33,
+   "support_1y": 47.58,
+   "touches": 4,
+   "dist_pct": 7.31,
+   "low_52w": 36.9,
+   "dist_52w_low_pct": 28.12,
+   "nearest": 47.58,
+   "nearest_dist_pct": 7.31,
+   "low_13w": 40.81,
+   "at_support": false
+  },
+  "PFE": {
+   "px": 26.72,
+   "support_1y": 24.72,
+   "touches": 7,
+   "dist_pct": 7.48,
+   "low_52w": 22.88,
+   "dist_52w_low_pct": 14.36,
+   "nearest": 25.42,
+   "nearest_dist_pct": 4.83,
+   "low_13w": 25.41,
+   "at_support": false
+  },
+  "TQQQ": {
+   "px": 54.76,
+   "support_1y": 50.39,
+   "touches": 3,
+   "dist_pct": 7.98,
+   "low_52w": 37.02,
+   "dist_52w_low_pct": 32.39,
+   "nearest": 50.39,
+   "nearest_dist_pct": 7.98,
+   "low_13w": 39.44,
+   "at_support": false
+  },
+  "MCD": {
+   "px": 286.08,
+   "support_1y": 262.86,
+   "touches": 7,
+   "dist_pct": 8.12,
+   "low_52w": 227.61,
+   "dist_52w_low_pct": 20.44,
+   "nearest": 274.8,
+   "nearest_dist_pct": 3.94,
+   "low_13w": 227.61,
+   "at_support": false
+  },
+  "WMB": {
+   "px": 74.76,
+   "support_1y": 68.12,
+   "touches": 9,
+   "dist_pct": 8.89,
+   "low_52w": 56.81,
+   "dist_52w_low_pct": 24.02,
+   "nearest": 70.54,
+   "nearest_dist_pct": 5.65,
+   "low_13w": 63.21,
+   "at_support": false
+  },
+  "OHI": {
+   "px": 49.15,
+   "support_1y": 44.55,
+   "touches": 6,
+   "dist_pct": 9.36,
+   "low_52w": 39.85,
+   "dist_52w_low_pct": 18.91,
+   "nearest": 46.8,
+   "nearest_dist_pct": 4.78,
+   "low_13w": 42.85,
+   "at_support": false
+  },
+  "T": {
+   "px": 24.45,
+   "support_1y": 21.92,
+   "touches": 9,
+   "dist_pct": 10.33,
+   "low_52w": 19.41,
+   "dist_52w_low_pct": 20.62,
+   "nearest": 24.4,
+   "nearest_dist_pct": 0.19,
+   "low_13w": 20.52,
+   "at_support": false
+  },
+  "HCC": {
+   "px": 88.07,
+   "support_1y": 78.91,
+   "touches": 6,
+   "dist_pct": 10.4,
+   "low_52w": 73.78,
+   "dist_52w_low_pct": 16.23,
+   "nearest": 85.15,
+   "nearest_dist_pct": 3.31,
+   "low_13w": 74.26,
+   "at_support": false
+  },
+  "XOM": {
+   "px": 160.06,
+   "support_1y": 142.08,
+   "touches": 5,
+   "dist_pct": 11.23,
+   "low_52w": 115.22,
+   "dist_52w_low_pct": 28.02,
+   "nearest": 156.25,
+   "nearest_dist_pct": 2.38,
+   "low_13w": 145.68,
+   "at_support": false
+  },
+  "D": {
+   "px": 67.02,
+   "support_1y": 58.95,
+   "touches": 4,
+   "dist_pct": 12.04,
+   "low_52w": 54.67,
+   "dist_52w_low_pct": 18.43,
+   "nearest": 65.38,
+   "nearest_dist_pct": 2.44,
+   "low_13w": 58.87,
+   "at_support": false
+  },
+  "KHC": {
+   "px": 24.5,
+   "support_1y": 21.52,
+   "touches": 6,
+   "dist_pct": 12.17,
+   "low_52w": 20.02,
+   "dist_52w_low_pct": 18.3,
+   "nearest": 24.31,
+   "nearest_dist_pct": 0.76,
+   "low_13w": 21.42,
+   "at_support": false
+  },
+  "OKE": {
+   "px": 94.83,
+   "support_1y": 82.59,
+   "touches": 8,
+   "dist_pct": 12.91,
+   "low_52w": 67.08,
+   "dist_52w_low_pct": 29.26,
+   "nearest": 93.04,
+   "nearest_dist_pct": 1.88,
+   "low_13w": 82.53,
+   "at_support": false
+  },
+  "MO": {
+   "px": 77.24,
+   "support_1y": 66.17,
+   "touches": 6,
+   "dist_pct": 14.33,
+   "low_52w": 52.17,
+   "dist_52w_low_pct": 32.45,
+   "nearest": 74.8,
+   "nearest_dist_pct": 3.16,
+   "low_13w": 65.78,
+   "at_support": false
+  },
+  "IBIT": {
+   "px": 28.16,
+   "support_1y": 24.02,
+   "touches": 1,
+   "dist_pct": 14.7,
+   "low_52w": 24.02,
+   "dist_52w_low_pct": 14.7,
+   "nearest": 24.02,
+   "nearest_dist_pct": 14.7,
+   "low_13w": 24.02,
+   "at_support": false
+  },
+  "MAIN": {
+   "px": 59.43,
+   "support_1y": 50.36,
+   "touches": 6,
+   "dist_pct": 15.27,
+   "low_52w": 46.56,
+   "dist_52w_low_pct": 21.66,
+   "nearest": 55.23,
+   "nearest_dist_pct": 7.07,
+   "low_13w": 51.65,
+   "at_support": false
+  },
+  "MMM": {
+   "px": 187.42,
+   "support_1y": 158.66,
+   "touches": 4,
+   "dist_pct": 15.35,
+   "low_52w": 137.44,
+   "dist_52w_low_pct": 26.67,
+   "nearest": 176.4,
+   "nearest_dist_pct": 5.88,
+   "low_13w": 158.54,
+   "at_support": false
+  },
+  "CVX": {
+   "px": 210.05,
+   "support_1y": 175.63,
+   "touches": 4,
+   "dist_pct": 16.39,
+   "low_52w": 144.39,
+   "dist_52w_low_pct": 31.26,
+   "nearest": 204.83,
+   "nearest_dist_pct": 2.49,
+   "low_13w": 190.45,
+   "at_support": false
+  },
+  "AWK": {
+   "px": 153.57,
+   "support_1y": 127.57,
+   "touches": 6,
+   "dist_pct": 16.93,
+   "low_52w": 118.11,
+   "dist_52w_low_pct": 23.09,
+   "nearest": 150.63,
+   "nearest_dist_pct": 1.91,
+   "low_13w": 125.58,
+   "at_support": false
+  },
+  "SWK": {
+   "px": 102.67,
+   "support_1y": 85.03,
+   "touches": 4,
+   "dist_pct": 17.18,
+   "low_52w": 64.01,
+   "dist_52w_low_pct": 37.65,
+   "nearest": 94.88,
+   "nearest_dist_pct": 7.58,
+   "low_13w": 85.06,
+   "at_support": false
+  },
+  "CSCO": {
+   "px": 132.79,
+   "support_1y": 107.62,
+   "touches": 3,
+   "dist_pct": 18.95,
+   "low_52w": 71.86,
+   "dist_52w_low_pct": 45.88,
+   "nearest": 115.62,
+   "nearest_dist_pct": 12.93,
+   "low_13w": 89.99,
+   "at_support": false
+  },
+  "IBM": {
+   "px": 285.07,
+   "support_1y": 226.08,
+   "touches": 5,
+   "dist_pct": 20.69,
+   "low_52w": 196.41,
+   "dist_52w_low_pct": 31.1,
+   "nearest": 281.67,
+   "nearest_dist_pct": 1.19,
+   "low_13w": 216.3,
+   "at_support": false
+  },
+  "SOXL": {
+   "px": 39.79,
+   "support_1y": 24.61,
+   "touches": 1,
+   "dist_pct": 38.16,
+   "low_52w": 24.61,
+   "dist_52w_low_pct": 38.16,
+   "nearest": 39.49,
+   "nearest_dist_pct": 0.75,
+   "low_13w": 24.61,
+   "at_support": false
+  }
+ },
+ "high_vol_sleeve": {
+  "IBIT": {
+   "px": 28.1599,
+   "verdict": "REJECT",
+   "blocked_by": [
+    "FILTER_SCORE(2/4<3)"
+   ],
+   "flags": [
+    "IBIT_VOL_GATE_FEED_IV_BELOW_HV30(0.856)_ACCUMULATION_BID_1_CONTRACT",
+    "INFO_LOW_VOLUME(5)"
+   ],
+   "pct_b": 0.5033,
+   "band_zone": null,
+   "strike": 26.5,
+   "otm_pct": 5.9,
+   "structure": "csp",
+   "long_strike": null,
+   "width": null,
+   "max_loss_put_phase": null,
+   "delta": -0.3297,
+   "credit": 129.0,
+   "ann_yield": 49.36,
+   "pct_nlv": 6.6,
+   "iv_feed": 0.5986,
+   "hv30": 0.699,
+   "iv_over_hv30": 0.856,
+   "trend_gate": null,
+   "own_trend": {
+    "sma50": 36.34,
+    "sma100": 40.03,
+    "bull": false
+   },
+   "off_1y_high_pct": -49.2,
+   "ret_1m_pct": -16.6,
+   "confirm_on_ibkr": [
+    "IBIT_vol_gate_IVpct13w>50_AND_IV>=HV30_on_IBKR_(fail=1_contract_accumulation_bid)",
+    "quote_warnings_present:LOW_VOLUME",
+    "depth_bidsize_x_asksize_not_in_feed"
+   ]
+  },
+  "SOXL": {
+   "px": 39.7933,
+   "verdict": "REJECT",
+   "blocked_by": [
+    "TREND_GATE(NVDA close 142.38 / SMA50 167.03 / SMA100 194.88)",
+    "VOL_AT_FILL(IV/HV30=0.524<0.95)"
+   ],
+   "flags": [
+    "INFO_LOW_OI(64)",
+    "INFO_LOW_VOLUME(59)",
+    "INFO_WIDE_SPREAD(21.11%)"
+   ],
+   "pct_b": 0.5712,
+   "band_zone": "B",
+   "strike": 28.0,
+   "otm_pct": 29.6,
+   "structure": "put_spread",
+   "long_strike": 22.0,
+   "width": 6.0,
+   "max_loss_put_phase": 522.0,
+   "delta": -0.1392,
+   "credit": 78.0,
+   "ann_yield": 28.24,
+   "pct_nlv": 7.0,
+   "iv_feed": 1.2835,
+   "hv30": 2.447,
+   "iv_over_hv30": 0.524,
+   "trend_gate": {
+    "ref": "NVDA",
+    "close": 142.38,
+    "sma50": 167.03,
+    "sma100": 194.88,
+    "bull": false
+   },
+   "own_trend": {
+    "sma50": 56.76,
+    "sma100": 93.68,
+    "bull": false
+   },
+   "off_1y_high_pct": -86.8,
+   "ret_1m_pct": 22.1,
+   "confirm_on_ibkr": [
+    "delta_at_skewed_put_IV_confirm_on_IBKR",
+    "IV_and_HV30_must_be_reconfirmed_on_IBKR",
+    "quote_warnings_present:WIDE_SPREAD,LOW_OI,LOW_VOLUME",
+    "depth_bidsize_x_asksize_not_in_feed"
+   ]
+  },
+  "TQQQ": {
+   "px": 54.76,
+   "verdict": "REJECT",
+   "blocked_by": [
+    "TREND_GATE(QQQ close 681.84 / SMA50 671.78 / SMA100 698.35)",
+    "VOL_AT_FILL(IV/HV30=0.492<0.95)"
+   ],
+   "flags": [
+    "INFO_LOW_OI(11)",
+    "INFO_LOW_VOLUME(75)"
+   ],
+   "pct_b": 0.8504,
+   "band_zone": "C",
+   "strike": 44.5,
+   "otm_pct": 18.7,
+   "structure": "csp",
+   "long_strike": null,
+   "width": null,
+   "max_loss_put_phase": null,
+   "delta": -0.0916,
+   "credit": 88.0,
+   "ann_yield": 20.05,
+   "pct_nlv": 11.1,
+   "iv_feed": 0.5381,
+   "hv30": 1.0934,
+   "iv_over_hv30": 0.492,
+   "trend_gate": {
+    "ref": "QQQ",
+    "close": 681.84,
+    "sma50": 671.78,
+    "sma100": 698.35,
+    "bull": false
+   },
+   "own_trend": {
+    "sma50": 55.63,
+    "sma100": 64.97,
+    "bull": false
+   },
+   "off_1y_high_pct": -36.7,
+   "ret_1m_pct": 19.0,
+   "confirm_on_ibkr": [
+    "delta_at_skewed_put_IV_confirm_on_IBKR",
+    "IV_and_HV30_must_be_reconfirmed_on_IBKR",
+    "quote_warnings_present:LOW_OI,LOW_VOLUME",
+    "depth_bidsize_x_asksize_not_in_feed"
+   ]
+  },
+  "nvda_earnings": {
+   "date": "2027-02-24",
+   "blackout": false,
+   "date_status": "ok"
+  },
+  "backtest_ref": {
+   "SOXL_15d5d_spread_NVDA_gate": "assigned 8%/cycle; +14%/yr full (+20% OOS 2020-26); worst position CVaR5 -34%; if assignments never recover +5%/yr (naked 10d: -1%)",
+   "TQQQ_10d_QQQ_gate_35DTE": "assigned 3%/cycle; worst position CVaR5 -22% (v9.10 %B map: -28%)",
+   "joint_stress_60k": "worst joint mark-to-market -$8.7k (-14.5% NLV); -$5.0k if nothing recovers"
+  }
+ },
+ "actionable": [
+  {
+   "sym": "IAU",
+   "zone": "GOLD",
+   "verdict": "PROVISIONAL_PASS",
+   "strike": 67.0,
+   "exp": "2027-01-29",
+   "dte": 36,
+   "delta": -0.3894,
+   "bid": 1.25,
+   "credit": 125.0,
+   "ann_yield": 18.92,
+   "pct_nlv": 16.8,
+   "score_4": 3,
+   "iv": 0.3118,
+   "iv_over_hv30": 1.067,
+   "vol_rank_proxy": 64.4,
+   "beta_rate": 1.044,
+   "anchor": 67.18,
+   "anchor_rule": "40-delta (gold)",
+   "flags": [
+    "INFO_LOW_OI(3)",
+    "INFO_LOW_VOLUME(5)",
+    "INFO_WIDE_SPREAD(36.07%)"
+   ],
+   "confirm_on_ibkr": [
+    "quote_warnings_present:WIDE_SPREAD,LOW_OI,LOW_VOLUME",
+    "gold_cap_40pct_of_NLV_counts_IAU_shares_plus_all_gold_puts_check_on_IBKR",
+    "depth_bidsize_x_asksize_not_in_feed"
+   ],
+   "alt_expiries": []
+  },
+  {
+   "sym": "MO",
+   "zone": "B",
+   "verdict": "PROVISIONAL_PASS",
+   "strike": 70.0,
+   "exp": "2027-01-29",
+   "dte": 36,
+   "delta": -0.1487,
+   "bid": 0.45,
+   "credit": 45.0,
+   "ann_yield": 6.52,
+   "pct_nlv": 17.5,
+   "score_4": 4,
+   "iv": 0.3113,
+   "iv_over_hv30": 1.37,
+   "vol_rank_proxy": 28.4,
+   "beta_rate": 0.322,
+   "anchor": 70.47,
+   "anchor_rule": "min(0.75sigma 71.58, spot-1.5ATR 74.88, 0.25delta 72.56) -> 0.75sigma - exdiv 1.11",
+   "flags": [
+    "EXDIV_INSIDE_TENOR($1.11)",
+    "EARNINGS_INSIDE_TENOR(2027-01-28)_CLOSE_OR_ROLL_BEFORE",
+    "SUB_BAND_DELTA(0.15<0.18)",
+    "INFO_VOL_RANK_PROXY(28.4<=30)",
+    "INFO_LOW_OI(66)",
+    "INFO_LOW_VOLUME(10)",
+    "INFO_WIDE_SPREAD(39.29%)"
+   ],
+   "confirm_on_ibkr": [
+    "quote_warnings_present:WIDE_SPREAD,LOW_OI,LOW_VOLUME",
+    "depth_bidsize_x_asksize_not_in_feed"
+   ],
+   "alt_expiries": []
+  },
+  {
+   "sym": "NEE",
+   "zone": "B",
+   "verdict": "PROVISIONAL_PASS",
+   "strike": 79.0,
+   "exp": "2027-01-29",
+   "dte": 36,
+   "delta": -0.2023,
+   "bid": 0.49,
+   "credit": 49.0,
+   "ann_yield": 6.29,
+   "pct_nlv": 19.8,
+   "score_4": 3,
+   "iv": 0.2503,
+   "iv_over_hv30": 1.337,
+   "vol_rank_proxy": 41.9,
+   "beta_rate": 1.031,
+   "anchor": 79.02,
+   "anchor_rule": "min(0.75sigma 79.02, spot-1.5ATR 81.74, 0.25delta 79.99) -> 0.75sigma",
+   "flags": [
+    "EARNINGS_INSIDE_TENOR(2027-01-27)_CLOSE_OR_ROLL_BEFORE",
+    "INFO_LOW_OI(1)",
+    "INFO_LOW_VOLUME(3)",
+    "INFO_WIDE_SPREAD(50.38%)"
+   ],
+   "confirm_on_ibkr": [
+    "quote_warnings_present:WIDE_SPREAD,LOW_OI,LOW_VOLUME",
+    "depth_bidsize_x_asksize_not_in_feed"
+   ],
+   "alt_expiries": []
+  }
+ ],
+ "near_miss": [
+  {
+   "sym": "BMY",
+   "zone": "B",
+   "strike": 51.0,
+   "blocked_by": "CREDIT_BELOW_MIN($19<$25)",
+   "ann_yield": 3.78
+  },
+  {
+   "sym": "D",
+   "zone": "B",
+   "strike": 62.5,
+   "blocked_by": "CREDIT_BELOW_MIN($5<$25)",
+   "ann_yield": 0.81
+  },
+  {
+   "sym": "IBIT",
+   "zone": "IBIT",
+   "strike": 26.5,
+   "blocked_by": "FILTER_SCORE(2/4<3)",
+   "ann_yield": 49.36
+  },
+  {
+   "sym": "KHC",
+   "zone": "B",
+   "strike": 22.5,
+   "blocked_by": "CREDIT_BELOW_MIN($16<$25)",
+   "ann_yield": 7.21
+  },
+  {
+   "sym": "PFE",
+   "zone": "B",
+   "strike": 24.0,
+   "blocked_by": "CREDIT_BELOW_MIN($7<$25)",
+   "ann_yield": 2.96
+  },
+  {
+   "sym": "SCHD",
+   "zone": "B",
+   "strike": 33.0,
+   "blocked_by": "CREDIT_BELOW_MIN($5<$25)",
+   "ann_yield": 1.54
+  },
+  {
+   "sym": "USB",
+   "zone": "B",
+   "strike": 49.0,
+   "blocked_by": "FILTER_SCORE(2/4<3)",
+   "ann_yield": 7.66
+  },
+  {
+   "sym": "VZ",
+   "zone": "C",
+   "strike": 46.0,
+   "blocked_by": "CREDIT_BELOW_MIN($21<$25)",
+   "ann_yield": 4.63
+  },
+  {
+   "sym": "WFC",
+   "zone": "B",
+   "strike": 73.0,
+   "blocked_by": "FILTER_SCORE(2/4<3)",
+   "ann_yield": 9.03
+  }
+ ],
+ "rejected": {
+  "EXC": "FILTER_SCORE(2/4<3) | CREDIT_BELOW_MIN($5<$25)",
+  "HCC": "FILTER_SCORE(2/4<3) | NO_LIVE_BID",
+  "KMB": "FROZEN_NO_NEW_CSP",
+  "MAIN": "FILTER_SCORE(2/4<3) | NO_LIVE_BID",
+  "O": "PERMANENTLY_EXCLUDED",
+  "OHI": "PERMANENTLY_EXCLUDED",
+  "OXY": "PERMANENTLY_EXCLUDED",
+  "SOXL": "TREND_GATE(NVDA close 142.38 / SMA50 167.03 / SMA100 194.88) | VOL_AT_FILL(IV/HV30=0.524<0.95)",
+  "T": "PERMANENTLY_EXCLUDED",
+  "TQQQ": "TREND_GATE(QQQ close 681.84 / SMA50 671.78 / SMA100 698.35) | VOL_AT_FILL(IV/HV30=0.492<0.95)",
+  "WMB": "FILTER_SCORE(2/4<3) | NO_LIVE_BID",
+  "XOM": "PERMANENTLY_EXCLUDED"
+ },
+ "above_size_cap": {
+  "AWK": {
+   "pct_nlv": 35.0,
+   "strike": 140.0,
+   "also": [
+    "CREDIT_BELOW_MIN($5<$25)"
+   ]
+  },
+  "CSCO": {
+   "pct_nlv": 28.7,
+   "strike": 115.0,
+   "also": []
+  },
+  "CVX": {
+   "pct_nlv": 48.8,
+   "strike": 195.0,
+   "also": []
+  },
+  "DUK": {
+   "pct_nlv": 30.0,
+   "strike": 120.0,
+   "also": [
+    "CREDIT_BELOW_MIN($10<$25)"
+   ]
+  },
+  "IBM": {
+   "pct_nlv": 63.7,
+   "strike": 255.0,
+   "also": [
+    "FILTER_SCORE(2/4<3)"
+   ]
+  },
+  "JNJ": {
+   "pct_nlv": 60.0,
+   "strike": 240.0,
+   "also": []
+  },
+  "KO": {
+   "pct_nlv": 22.2,
+   "strike": 89.0,
+   "also": []
+  },
+  "LOW": {
+   "pct_nlv": 50.0,
+   "strike": 200.0,
+   "also": []
+  },
+  "MCD": {
+   "pct_nlv": 66.2,
+   "strike": 265.0,
+   "also": []
+  },
+  "MMM": {
+   "pct_nlv": 38.8,
+   "strike": 155.0,
+   "also": [
+    "NO_LIVE_BID"
+   ]
+  },
+  "OKE": {
+   "pct_nlv": 21.9,
+   "strike": 87.5,
+   "also": []
+  },
+  "PEP": {
+   "pct_nlv": 32.8,
+   "strike": 131.0,
+   "also": [
+    "FILTER_SCORE(2/4<3)"
+   ]
+  },
+  "PM": {
+   "pct_nlv": 42.5,
+   "strike": 170.0,
+   "also": []
+  },
+  "SO": {
+   "pct_nlv": 22.0,
+   "strike": 88.0,
+   "also": [
+    "NO_LIVE_BID"
+   ]
+  },
+  "SWK": {
+   "pct_nlv": 23.8,
+   "strike": 95.0,
+   "also": []
+  },
+  "TGT": {
+   "pct_nlv": 37.5,
+   "strike": 150.0,
+   "also": [
+    "VOL_AT_FILL(IV/HV30=0.901<0.95)",
+    "RATE_GATE(beta_rate=0.877>0.50)"
+   ]
+  }
+ },
+ "reader_notes": [
+  "bid/ann_yield are yfinance screening quotes, ~15 min delayed. Confirm on IBKR before any ticket.",
+  "vol_rank_proxy is an HV30 percentile, NOT the 52-week IV Rank the doctrine specifies. No IV history is available from either feed.",
+  "PROVISIONAL_PASS = every doctrine test in this file passed; the items in confirm_on_ibkr still have to be checked live.",
+  "Full inputs remain in brief_market.json / scan.json if a number here needs auditing.",
+  "v10.0: exp_date/dte at the top are the run DEFAULT. A ticker whose earnings fall inside it is moved to an earlier listed Friday (flag EXPIRY_MOVED_BEFORE_EARNINGS) - read exp/dte per row.",
+  "v10.0: EXDIV_INSIDE_TENOR, EARNINGS_INSIDE_TENOR and INFO_LOW_OI / INFO_LOW_VOLUME / INFO_WIDE_SPREAD are flags, not rejects. Liquidity is checked by the owner on IBKR before the ticket.",
+  "15 Nov 2026: EARNINGS_DATE_UNKNOWN / EARNINGS_ESTIMATED_* mean the feed has no usable next earnings date (see data_quality) - get the real date before a ticket. INFO_EARNINGS_DATE_STALE = stale, but the estimate is clear of the tenor. QUOTE_SUSPECT = the feed bid is far above the model price; the yield is not real until IBKR confirms it.",
+  "v10.1 (15 Nov 2026): above_size_cap = strike x 100 is over the per-ticker cap at nlv_assumed (20%; gold 40%; IBIT none). Recompute at the real NLV. INFO_VOL_RANK_PROXY in Zones B/C is information, not a reject (it still rejects in Zone A). ATR is the true-range ATR(14). alt_expiries lists other listed expiries (30-55 DTE) for when the default expiry week is taken.",
+  "15 Nov 2026: G0-8 is now the WEEKLY RSI the spec asks for (it was daily until 13 Nov) - gate0.spy_rsi_basis says which was used. Scores before this date are not like-for-like on that indicator.",
+  "v10.2 (23 Nov 2026): gate0.vrp = VIX - SPY RV20, INFORMATION ONLY (the cap was rejected by backtest). gate0.gamma_manual is the owner's Barchart reading, information only. stress_cap_applies = gold/IBIT new puts are 1 contract max and total put notional after the trade must stay <= 90% of total cash (check on IBKR; flag STRESS_CAP). cc_timing_wait lists underlyings where a covered call must wait (oversold; no close above the 20-day MA yet; max 20 sessions).",
+  "quote_session != RTH: option quotes were taken after the close and are degraded. CREDIT_BELOW_MIN / WIDE_SPREAD / NO_LIVE_BID / yields are not reliable; zone, gate, blackout, ex-div and concentration verdicts are."
+ ]
+}

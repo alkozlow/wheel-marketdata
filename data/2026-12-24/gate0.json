@@ -1,0 +1,79 @@
+{
+  "timestamp": "2026-12-24T18:24:46",
+  "posture": "SELECTIVE",
+  "score": 6.5,
+  "max_score": 9.0,
+  "vix": 14.95,
+  "vix3m": 18.74,
+  "spy": 740.1,
+  "spy_vs_20d": 2.69,
+  "spy_vs_50d": 0.5,
+  "spy_vs_200d": 0.99,
+  "spy_rsi": 51.2,
+  "spy_rsi_basis": "weekly",
+  "spy_rsi_daily": 57.4,
+  "pct_above_50d": 52.0,
+  "pct_above_20d": 73.0,
+  "n_highs": 6,
+  "spy_rv20": 21.19,
+  "vrp": -6.24,
+  "vrp_cap_active": false,
+  "vrp_note": "INFO_ONLY (cap rejected by backtest 23 Nov 2026)",
+  "indicators": [
+    {
+      "name": "G0-1 VIX",
+      "value": "14.949999809265137",
+      "score": 1.0,
+      "signal": "\u2705 PASS"
+    },
+    {
+      "name": "G0-2 Term structure",
+      "value": "18.74 vs 14.95",
+      "score": 1.0,
+      "signal": "\u2705 PASS"
+    },
+    {
+      "name": "G0-3 % > 50D MA",
+      "value": "52.0%",
+      "score": 0.5,
+      "signal": "\ud83d\udfe1 CAUTION"
+    },
+    {
+      "name": "G0-4 % > 20D MA",
+      "value": "73.0%",
+      "score": 1.0,
+      "signal": "\u2705 PASS"
+    },
+    {
+      "name": "G0-5 SPY vs 20D",
+      "value": "+2.7%",
+      "score": 1.0,
+      "signal": "\u2705 PASS"
+    },
+    {
+      "name": "G0-6 SPY vs 50D",
+      "value": "+0.5%",
+      "score": 0.5,
+      "signal": "\ud83d\udfe1 CAUTION"
+    },
+    {
+      "name": "G0-7 SPY vs 200D",
+      "value": "+1.0%",
+      "score": 0.5,
+      "signal": "\ud83d\udfe1 CAUTION"
+    },
+    {
+      "name": "G0-8 SPY RSI wkly",
+      "value": "51.23431968482384",
+      "score": 1.0,
+      "signal": "\u2705 PASS"
+    },
+    {
+      "name": "G0-9 1M new highs",
+      "value": "6/20",
+      "score": 0.0,
+      "signal": "\u274c FAIL"
+    }
+  ],
+  "action": "Up to 3 names analysed; 1\u20132 new puts"
+}
